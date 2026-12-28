@@ -4,6 +4,18 @@ A mod for the ZX Spectrum Next of two Spectrum programs that Ivan Berg Software 
 
 The rules, questions, texts and screens are those of the originals. The tapes are now on the SD card. The start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/question.png" width="320" height="256" alt="A right answer in the quiz"> <img src="docs/screenshots/start.png" width="320" height="256" alt="The start screen, with the black chair"> <img src="docs/screenshots/editor.png" width="320" height="256" alt="A question on its card in Quizmaster">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [BBC Mastermind Enhancer](https://spun.nextbestnetwork.com/catalogue/3a6ntu). On a Next with SPUN:
+
+```
+.spun get 3a6ntu
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/3a6ntu/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/bbc_mastermind](https://www.stalepixels.com/dev/spooge/bbc_mastermind/).
+
 ## What you need
 
 - A ZX Spectrum Next.
