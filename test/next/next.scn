@@ -1,0 +1,17 @@
+# The program with the four originals on the card. next.py starts it. The
+# harness takes no name with a space, so the card gives the files their names.
+put $MM_NEX /mm/MM.nex
+put $MM_OUT/A.TZX /mm/A.TZX
+put $MM_OUT/B.TZX /mm/B.TZX
+put $MM_OUT/C.TZX /mm/C.TZX
+put $MM_OUT/D.TZX /mm/D.TZX
+autostart .cd "/mm"
+autostart MOVE "A.TZX" TO "BBC Mastermind.tzx"
+autostart MOVE "B.TZX" TO "BBC Mastermind - Data - Side A.tzx"
+autostart MOVE "C.TZX" TO "BBC Mastermind - Data - Side B.tzx"
+autostart MOVE "D.TZX" TO "BBC Mastermind Quizmaster.tzx"
+autostart .nexload MM.nex
+no-network
+mame -nothrottle
+seconds 900
+timeout 100
